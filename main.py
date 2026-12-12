@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I survived payday for six hours: rent took the big bills, a Steam sale "
-    "took the rest, and now I'm guarding coins for instant noodles until Friday."
+    "Yesterday I held a whole paycheck; today I'm a leather hammock for "
+    "three coins, an expired coupon, and a receipt I'm too scared to read."
 )
 
 
